@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Loss Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  </head>
+  <body>
+    <h2>Recognized Loss Calculator</h2>
+
+    <input type="file" id="fileInput" />
+    <button id="calculateBtn">Calculate</button>
+
+    <h3>Total Loss: <span id="totalLoss">0</span></h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Buy Price</th>
+          <th>Sell Price</th>
+          <th>Quantity</th>
+          <th>Loss</th>
+        </tr>
+      </thead>
+      <tbody id="resultBody"></tbody>
+    </table>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
